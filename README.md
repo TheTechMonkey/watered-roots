@@ -1,6 +1,6 @@
 # Watered Roots
 
-A small Fabric mod for Minecraft 26.3 that lets underground water keep farmland
+A small Fabric mod for Minecraft 26.4 that lets underground water keep farmland
 hydrated.
 
 Vanilla watering still works normally. Water beside farmland continues to
